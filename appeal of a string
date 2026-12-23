@@ -1,0 +1,23 @@
+
+long long appealSum(char* s) {
+    int last[26];
+    int i;
+
+    for (i = 0; i < 26; i++) {
+        last[i] = -1;
+    }
+
+    long long total = 0;
+    long long current = 0;
+
+    for (i = 0; s[i] != '\0'; i++) {
+        int ch = s[i] - 'a';
+
+        current += i - last[ch];
+        total += current;
+
+        last[ch] = i;
+    }
+
+    return total;
+}
