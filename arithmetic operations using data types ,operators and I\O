@@ -1,0 +1,49 @@
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+    float x, y;
+    int sum, sub, mul, mod;
+    float div;
+
+    // Reading integer values
+    printf("Enter two integer numbers: ");
+    scanf("%d %d", &a, &b);
+
+    // Arithmetic operations
+    sum = a + b;
+    sub = a - b;
+    mul = a * b;
+    div = (float)a / b;
+    mod = a % b;
+
+    // Displaying results
+    printf("\nArithmetic Operations on Integers\n");
+    printf("Addition = %d\n", sum);
+    printf("Subtraction = %d\n", sub);
+    printf("Multiplication = %d\n", mul);
+    printf("Division = %.2f\n", div);
+    printf("Modulus = %d\n", mod);
+
+    // Reading float values
+    printf("\nEnter two decimal numbers: ");
+    scanf("%f %f", &x, &y);
+
+    // Arithmetic operations on float
+    printf("\nArithmetic Operations on Float\n");
+    printf("Addition = %.2f\n", x + y);
+    printf("Subtraction = %.2f\n", x - y);
+    printf("Multiplication = %.2f\n", x * y);
+
+    if (y != 0)
+    {
+        printf("Division = %.2f\n", x / y);
+    }
+    else
+    {
+        printf("Division is not possible\n");
+    }
+
+    return 0;
+}
